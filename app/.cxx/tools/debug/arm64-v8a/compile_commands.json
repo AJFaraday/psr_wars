@@ -1,0 +1,32 @@
+[
+{
+  "directory": "/Users/ajfaraday/psr_wars/app/.cxx/Debug/t36442q5/arm64-v8a",
+  "command": "/Users/ajfaraday/Library/Android/sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang++ --target=aarch64-none-linux-android35 --sysroot=/Users/ajfaraday/Library/Android/sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/darwin-x86_64/sysroot -Dpsrwars_EXPORTS -isystem /Users/ajfaraday/.gradle/caches/9.2.1/transforms/08c87c533c5d468f4438463718172e88/transformed/games-activity-4.0.0/prefab/modules/game-activity_static/include -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fno-limit-debug-info  -fPIC -o CMakeFiles/psrwars.dir/main.cpp.o -c /Users/ajfaraday/psr_wars/app/src/main/cpp/main.cpp",
+  "file": "/Users/ajfaraday/psr_wars/app/src/main/cpp/main.cpp"
+},
+{
+  "directory": "/Users/ajfaraday/psr_wars/app/.cxx/Debug/t36442q5/arm64-v8a",
+  "command": "/Users/ajfaraday/Library/Android/sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang++ --target=aarch64-none-linux-android35 --sysroot=/Users/ajfaraday/Library/Android/sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/darwin-x86_64/sysroot -Dpsrwars_EXPORTS -isystem /Users/ajfaraday/.gradle/caches/9.2.1/transforms/08c87c533c5d468f4438463718172e88/transformed/games-activity-4.0.0/prefab/modules/game-activity_static/include -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fno-limit-debug-info  -fPIC -o CMakeFiles/psrwars.dir/AndroidOut.cpp.o -c /Users/ajfaraday/psr_wars/app/src/main/cpp/AndroidOut.cpp",
+  "file": "/Users/ajfaraday/psr_wars/app/src/main/cpp/AndroidOut.cpp"
+},
+{
+  "directory": "/Users/ajfaraday/psr_wars/app/.cxx/Debug/t36442q5/arm64-v8a",
+  "command": "/Users/ajfaraday/Library/Android/sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang++ --target=aarch64-none-linux-android35 --sysroot=/Users/ajfaraday/Library/Android/sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/darwin-x86_64/sysroot -Dpsrwars_EXPORTS -isystem /Users/ajfaraday/.gradle/caches/9.2.1/transforms/08c87c533c5d468f4438463718172e88/transformed/games-activity-4.0.0/prefab/modules/game-activity_static/include -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fno-limit-debug-info  -fPIC -o CMakeFiles/psrwars.dir/Renderer.cpp.o -c /Users/ajfaraday/psr_wars/app/src/main/cpp/Renderer.cpp",
+  "file": "/Users/ajfaraday/psr_wars/app/src/main/cpp/Renderer.cpp"
+},
+{
+  "directory": "/Users/ajfaraday/psr_wars/app/.cxx/Debug/t36442q5/arm64-v8a",
+  "command": "/Users/ajfaraday/Library/Android/sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang++ --target=aarch64-none-linux-android35 --sysroot=/Users/ajfaraday/Library/Android/sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/darwin-x86_64/sysroot -Dpsrwars_EXPORTS -isystem /Users/ajfaraday/.gradle/caches/9.2.1/transforms/08c87c533c5d468f4438463718172e88/transformed/games-activity-4.0.0/prefab/modules/game-activity_static/include -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fno-limit-debug-info  -fPIC -o CMakeFiles/psrwars.dir/Shader.cpp.o -c /Users/ajfaraday/psr_wars/app/src/main/cpp/Shader.cpp",
+  "file": "/Users/ajfaraday/psr_wars/app/src/main/cpp/Shader.cpp"
+},
+{
+  "directory": "/Users/ajfaraday/psr_wars/app/.cxx/Debug/t36442q5/arm64-v8a",
+  "command": "/Users/ajfaraday/Library/Android/sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang++ --target=aarch64-none-linux-android35 --sysroot=/Users/ajfaraday/Library/Android/sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/darwin-x86_64/sysroot -Dpsrwars_EXPORTS -isystem /Users/ajfaraday/.gradle/caches/9.2.1/transforms/08c87c533c5d468f4438463718172e88/transformed/games-activity-4.0.0/prefab/modules/game-activity_static/include -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fno-limit-debug-info  -fPIC -o CMakeFiles/psrwars.dir/TextureAsset.cpp.o -c /Users/ajfaraday/psr_wars/app/src/main/cpp/TextureAsset.cpp",
+  "file": "/Users/ajfaraday/psr_wars/app/src/main/cpp/TextureAsset.cpp"
+},
+{
+  "directory": "/Users/ajfaraday/psr_wars/app/.cxx/Debug/t36442q5/arm64-v8a",
+  "command": "/Users/ajfaraday/Library/Android/sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang++ --target=aarch64-none-linux-android35 --sysroot=/Users/ajfaraday/Library/Android/sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/darwin-x86_64/sysroot -Dpsrwars_EXPORTS -isystem /Users/ajfaraday/.gradle/caches/9.2.1/transforms/08c87c533c5d468f4438463718172e88/transformed/games-activity-4.0.0/prefab/modules/game-activity_static/include -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fno-limit-debug-info  -fPIC -o CMakeFiles/psrwars.dir/Utility.cpp.o -c /Users/ajfaraday/psr_wars/app/src/main/cpp/Utility.cpp",
+  "file": "/Users/ajfaraday/psr_wars/app/src/main/cpp/Utility.cpp"
+}
+]

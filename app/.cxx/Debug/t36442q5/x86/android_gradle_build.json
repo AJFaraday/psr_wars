@@ -1,0 +1,38 @@
+{
+  "buildFiles": [
+    "/Users/ajfaraday/psr_wars/app/src/main/cpp/CMakeLists.txt"
+  ],
+  "cleanCommandsComponents": [
+    [
+      "/Users/ajfaraday/Library/Android/sdk/cmake/3.22.1/bin/ninja",
+      "-C",
+      "/Users/ajfaraday/psr_wars/app/.cxx/Debug/t36442q5/x86",
+      "clean"
+    ]
+  ],
+  "buildTargetsCommandComponents": [
+    "/Users/ajfaraday/Library/Android/sdk/cmake/3.22.1/bin/ninja",
+    "-C",
+    "/Users/ajfaraday/psr_wars/app/.cxx/Debug/t36442q5/x86",
+    "{LIST_OF_TARGETS_TO_BUILD}"
+  ],
+  "libraries": {
+    "psrwars::@6890427a1f51a3e7e1df": {
+      "toolchain": "toolchain",
+      "abi": "x86",
+      "artifactName": "psrwars",
+      "output": "/Users/ajfaraday/psr_wars/app/build/intermediates/cxx/Debug/t36442q5/obj/x86/libpsrwars.so",
+      "runtimeFiles": []
+    }
+  },
+  "toolchains": {
+    "toolchain": {
+      "cCompilerExecutable": "/Users/ajfaraday/Library/Android/sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang.lld",
+      "cppCompilerExecutable": "/Users/ajfaraday/Library/Android/sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang++.lld"
+    }
+  },
+  "cFileExtensions": [],
+  "cppFileExtensions": [
+    "cpp"
+  ]
+}

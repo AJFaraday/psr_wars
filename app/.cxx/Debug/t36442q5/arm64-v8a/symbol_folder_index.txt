@@ -1,0 +1,1 @@
+/Users/ajfaraday/psr_wars/app/build/intermediates/cxx/Debug/t36442q5/obj/arm64-v8a

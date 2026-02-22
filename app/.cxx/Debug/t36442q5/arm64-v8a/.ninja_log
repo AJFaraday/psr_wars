@@ -1,0 +1,8 @@
+# ninja log v5
+1	584	1771583076744217448	CMakeFiles/psrwars.dir/AndroidOut.cpp.o	320e6b38ffe9b255
+2	590	1771583076748445226	CMakeFiles/psrwars.dir/Utility.cpp.o	7caa91e8b37d42a6
+2	598	1771583076758601652	CMakeFiles/psrwars.dir/TextureAsset.cpp.o	cfcca1dac941586
+1	604	1771583076764875507	CMakeFiles/psrwars.dir/Shader.cpp.o	1d846581523ca92
+1	609	1771583076769977282	CMakeFiles/psrwars.dir/main.cpp.o	39aa79ab49f17c1c
+1	740	1771583076899219370	CMakeFiles/psrwars.dir/Renderer.cpp.o	599b703d89770e42
+740	793	1771583076943976685	/Users/ajfaraday/psr_wars/app/build/intermediates/cxx/Debug/t36442q5/obj/arm64-v8a/libpsrwars.so	613daf717295fe0b

@@ -1,0 +1,27 @@
+{
+  "buildFiles": [
+    "/Users/ajfaraday/psr_wars/app/src/main/cpp/CMakeLists.txt"
+  ],
+  "cleanCommandsComponents": [
+    [
+      "/Users/ajfaraday/Library/Android/sdk/cmake/3.22.1/bin/ninja",
+      "-C",
+      "/Users/ajfaraday/psr_wars/app/.cxx/Debug/t36442q5/arm64-v8a",
+      "clean"
+    ]
+  ],
+  "buildTargetsCommandComponents": [
+    "/Users/ajfaraday/Library/Android/sdk/cmake/3.22.1/bin/ninja",
+    "-C",
+    "/Users/ajfaraday/psr_wars/app/.cxx/Debug/t36442q5/arm64-v8a",
+    "{LIST_OF_TARGETS_TO_BUILD}"
+  ],
+  "libraries": {
+    "psrwars::@6890427a1f51a3e7e1df": {
+      "artifactName": "psrwars",
+      "abi": "arm64-v8a",
+      "output": "/Users/ajfaraday/psr_wars/app/build/intermediates/cxx/Debug/t36442q5/obj/arm64-v8a/libpsrwars.so",
+      "runtimeFiles": []
+    }
+  }
+}

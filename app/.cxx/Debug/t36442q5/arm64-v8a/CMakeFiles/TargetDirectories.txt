@@ -1,0 +1,3 @@
+/Users/ajfaraday/psr_wars/app/.cxx/Debug/t36442q5/arm64-v8a/CMakeFiles/psrwars.dir
+/Users/ajfaraday/psr_wars/app/.cxx/Debug/t36442q5/arm64-v8a/CMakeFiles/edit_cache.dir
+/Users/ajfaraday/psr_wars/app/.cxx/Debug/t36442q5/arm64-v8a/CMakeFiles/rebuild_cache.dir
